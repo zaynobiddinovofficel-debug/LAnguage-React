@@ -15,7 +15,7 @@ export default function FooterSection() {
         </div>
 
         <div className="max-w-[1110px] flex flex-col justify-between">
-          <ul className="flex flex-wrap text-1 gap-10 mb-8 md:mb-12 uppercase font-medium">
+          <ul className="flex flex-wrap text-1 gap-8 mb-8 md:mb-12 uppercase font-medium">
             <li>
               <a href="#" className="hover:text-[#D87D4A] transition">{t("Home")}</a>
             </li>
